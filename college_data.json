@@ -1,0 +1,53 @@
+{
+    "college_name": "ABC College of Engineering",
+    "location": "Kolkata, West Bengal, India",
+    "established": "2010",
+
+    "courses": [
+        "B.Tech Computer Science and Engineering",
+        "B.Tech Information Technology",
+        "B.Tech Electronics and Communication Engineering",
+        "B.Tech Mechanical Engineering"
+    ],
+
+    "departments": [
+        "Computer Science and Engineering",
+        "Information Technology",
+        "Electronics and Communication Engineering",
+        "Mechanical Engineering"
+    ],
+
+    "facilities": [
+        "Central Library",
+        "Computer Laboratory",
+        "Networking Laboratory",
+        "Cafeteria",
+        "Seminar Hall",
+        "Sports Ground",
+        "Wi-Fi Campus"
+    ],
+
+    "library": {
+        "timing": "9:00 AM to 6:00 PM",
+        "days": "Monday to Saturday"
+    },
+
+    "admission": {
+        "process": "Admission is conducted according to the applicable admission rules and entrance examination requirements.",
+        "documents": [
+            "Class 10 certificate",
+            "Class 12 certificate",
+            "Entrance examination scorecard",
+            "Government ID proof",
+            "Passport-size photographs"
+        ]
+    },
+
+    "contact": {
+        "phone": "+91-XXXXXXXXXX",
+        "email": "info@abccollege.edu",
+        "website": "https://www.example.com"
+    },
+
+    "working_hours": "Monday to Saturday, 9:00 AM to 5:00 PM"
+}

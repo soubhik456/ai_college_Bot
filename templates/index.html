@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>AI College Assistant</title>
+
+    <link rel="stylesheet"
+          href="{{ url_for('static', filename='style.css') }}">
+</head>
+
+<body>
+
+    <div class="container">
+
+        <header class="header">
+
+            <div>
+                <h1>🤖 AI College Assistant</h1>
+
+                <p>
+                    Ask me anything about the college
+                </p>
+            </div>
+
+            <button id="clearBtn">
+                Clear Chat
+            </button>
+
+        </header>
+
+
+        <main id="chatBox" class="chat-box">
+
+            <div class="message bot-message">
+
+                <div class="avatar">
+                    🤖
+                </div>
+
+                <div class="message-content">
+
+                    <strong>AI Assistant</strong>
+
+                    <p>
+                        Hello! 👋<br>
+                        How can I help you today?
+                    </p>
+
+                </div>
+
+            </div>
+
+        </main>
+
+
+        <div class="suggestions">
+
+            <button onclick="sendSuggestion('What courses does the college offer?')">
+                Courses
+            </button>
+
+            <button onclick="sendSuggestion('What are the library timings?')">
+                Library
+            </button>
+
+            <button onclick="sendSuggestion('What documents are required for admission?')">
+                Admission
+            </button>
+
+            <button onclick="sendSuggestion('What facilities does the college have?')">
+                Facilities
+            </button>
+
+        </div>
+
+
+        <div class="input-area">
+
+            <input
+                type="text"
+                id="messageInput"
+                placeholder="Type your question..."
+                autocomplete="off"
+            >
+
+            <button id="sendBtn">
+                Send
+            </button>
+
+        </div>
+
+
+        <footer>
+            <p>AI College Assistant | Industrial Project</p>
+        </footer>
+
+    </div>
+
+
+    <script src="{{ url_for('static', filename='script.js') }}"></script>
+
+</body>
+
+</html>
